@@ -1,0 +1,5 @@
+name: chatroom
+
+dependencies:
+  - python=3.12
+  - tk
